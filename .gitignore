@@ -1,0 +1,12 @@
+# Bỏ file chứa thông tin nhạy cảm
+.env
+
+# Cơ sở dữ liệu
+*.db
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
